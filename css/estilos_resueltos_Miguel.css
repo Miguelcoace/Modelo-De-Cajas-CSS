@@ -1,0 +1,93 @@
+.ej1.caja1 {
+
+    width: 250px;
+    height: 200px;
+    border: 5px solid red;
+    background-color: lightgray;
+    padding: 10px;
+    margin: 25px;
+
+}
+
+.ej1.caja2 {
+    width: 300px;
+    height: 200px;
+    border: 7px solid green;
+    background-color: gray;
+    color: white;
+    padding: 5px;
+    margin: 0px;
+}
+
+.contenedor {
+    border: 5px solid red;
+    padding: 5px;
+    width: 50%;
+    padding-bottom: 50px;
+}
+
+.ej2.caja1 {
+    border: 5px green solid;
+    width: 50%;
+    margin-top: 10px;
+    margin-left: 10px;
+}
+
+.ej2.caja2 {
+    border:5px solid blue;
+    width: 50%;
+    margin: 10px 50px;
+}
+
+.ej2.caja3 {
+    border: 5px solid orange;
+    margin-top: 10px;
+    margin-left: 100px;
+    width: 50%;
+}
+
+.ej3.caja1 {
+    border: 5px solid red;
+    width: 500px;
+    margin: 10px;
+}
+
+.ej3.caja2 {
+    border: 5px solid blue;
+    width: 500px;
+    margin: 10px;
+    padding: 25px;
+}
+
+.ej3.caja3 {
+    border: 5px solid green;
+    width: 500px;
+    margin: 10px;
+    padding: 50px;
+}
+
+.ej4.caja1{
+    border-top: 5px dotted green;
+    border-bottom: 5px dotted red;
+    border-left: 5px dashed blue;
+    border-right: 5px dashed orange;
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+}
+
+.ej4.caja2 {
+    border-top: 5px outset cyan;
+    border-bottom: 5px outset pink;
+    border-left: 10px outset black;
+    border-right: 10px outset black;
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+}
+
+.ej4.caja3 {
+    border:2px solid black;
+    text-align: center;
+    padding: 10px;
+}
